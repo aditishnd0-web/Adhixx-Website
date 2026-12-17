@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADHIXX.TECH — Learn. Build. Flex. 💅</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#FFF6E5;color:#111;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:100;background:#111;color:white;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;flex-wrap:wrap;gap:10px}
+nav b{font-size:23px}nav b span{color:#FF2E9A}
+nav a{color:#ddd;text-decoration:none;font-size:14px;font-weight:700;margin:0 7px}
+.pill{background:#FF2E9A;color:white;border:none;padding:11px 22px;border-radius:100px;font-weight:900;cursor:pointer}
+.hero{background:linear-gradient(135deg,#FF2E9A,#7C3AED,#00C2FF);color:white;padding:55px 18px 40px;text-align:center;border-radius:0 0 40px 40px;position:relative}
+.float{position:absolute;font-size:38px;animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+.badge{display:inline-block;background:#FFE600;color:#111;padding:7px 16px;border-radius:100px;font-weight:900;font-size:13px;border:2px solid #111}
+.hero h1{font-size:58px;line-height:.95;margin:18px 0;font-weight:900}
+@media(max-width:600px){.hero h1{font-size:38px}}
+.hero h1 .y{background:#FFE600;color:#111;padding:2px 14px;border-radius:14px;display:inline-block}
+.hero h1 .w{background:white;color:#FF2E9A;padding:2px 14px;border-radius:14px;display:inline-block}
+.hero p{max-width:620px;margin:18px auto;font-size:17px;line-height:1.6}
+.btn-w{background:white;color:#111;border:3px solid #111;padding:14px 28px;border-radius:100px;font-weight:900;font-size:16px;margin:5px;cursor:pointer}
+.btn-b{background:#111;color:white;border:3px solid white;padding:14px 28px;border-radius:100px;font-weight:900;font-size:16px;margin:5px;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:920px;margin:30px auto 0}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:white;color:#111;padding:18px 10px;border-radius:22px;border:3px solid #111;box-shadow:5px 5px 0 #111}
+.stat:nth-child(2){background:#FFE600}.stat:nth-child(3){background:#B0F0FF}.stat:nth-child(4){background:#FFD6E8}
+.marquee{background:#111;color:#FFE600;padding:13px;overflow:hidden;white-space:nowrap;font-weight:900}
+.marquee span{display:inline-block;animation:scroll 18s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.sec{padding:50px 18px;max-width:1080px;margin:auto}
+.sec h2{font-size:40px;text-align:center}
+@media(max-width:600px){.sec h2{font-size:30px}}
+.sub{text-align:center;color:#666;margin-top:10px}
+.sticker{display:inline-block;background:#FF2E9A;color:white;padding:4px 12px;border-radius:100px;font-size:14px}
+.bento{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;margin-top:28px}
+@media(max-width:700px){.bento{grid-template-columns:1fr 1fr}}
+.bento div{border:3px solid #111;border-radius:24px;padding:20px;box-shadow:6px 6px 0 #111}
+.b1{background:#fff}.b2{background:#FFE600}.b3{background:#D6E8FF}.b4{background:#E8D6FF}.b5{background:#111;color:white;grid-column:span 2}
+.domains{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+@media(max-width:700px){.domains{grid-template-columns:repeat(2,1fr)}}
+.dcard{padding:20px 12px;border-radius:24px;border:3px solid #111;text-align:center;box-shadow:5px 5px 0 #111;cursor:pointer}
+.dcard .e{font-size:42px}.dcard h3{font-size:16px;margin:10px 0}.dcard small{background:#111;color:white;padding:5px 12px;border-radius:100px;font-size:11px}
+.c1{background:#FFD6E8}.c2{background:#D6FFD6}.c3{background:#FFE6CC}.c4{background:#D6E8FF}.c5{background:#E8D6FF}.c6{background:#FFF3B0}.c7{background:#B0F0FF}.c8{background:#FFC9C9}.c9{background:#D6FFF5}.c10{background:#E0E0E0}.c11{background:#FFD6F5}.c12{background:#D6FFB0}
+.process-wrap{background:#111;border-radius:35px;padding:30px 18px;color:white}
+.timeline{max-width:750px;margin:28px auto;display:flex;flex-direction:column;gap:14px}
+.step{display:flex;gap:14px;align-items:center;background:white;color:#111;border-radius:20px;padding:16px;border:3px solid #FFE600}
+.step .num{min-width:56px;height:56px;background:#FFE600;border:3px solid #111;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px}
+.form-box{background:linear-gradient(135deg,#FF2E9A,#7C3AED);border:3px solid #111;border-radius:30px;padding:26px;max-width:660px;margin:28px auto;box-shadow:10px 10px 0 #111}
+.form-box input,.form-box select{width:100%;padding:14px;border-radius:14px;border:3px solid #111;margin-bottom:12px;font-size:15px}
+.form-box button{width:100%;background:#FFE600;border:3px solid #111;padding:15px;border-radius:14px;font-weight:900;font-size:19px;cursor:pointer}
+.terms{background:white;border:3px solid #111;border-radius:26px;padding:24px;max-width:760px;margin:28px auto;line-height:1.9;box-shadow:8px 8px 0 #7C3AED}
+.footer{background:#111;color:white;text-align:center;padding:28px 18px}.footer b{color:#FFE600}
+#popup{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:200;padding:20px}
+.popup-box{background:#FFE600;border:4px solid #111;padding:32px 22px;border-radius:28px;text-align:center;max-width:370px;width:100%}
+</style>
+</head>
+<body>
+<nav><b>ADHIXX<span>.TECH</span> ✨</b><div><a href="#home">Home</a><a href="#domains">Domains</a><a href="#process">Journey</a><a href="#apply">Apply</a><a href="#terms">Terms</a></div><button class="pill" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">Apply Now 🚀</button></nav>
+<div id="home" class="hero">
+<span class="float" style="top:20px;left:4%">💜</span><span class="float" style="top:80px;right:5%">🔥</span><span class="float" style="bottom:30px;left:8%">🚀</span><span class="float" style="bottom:50px;right:8%">⭐</span>
+<span class="badge">✨ NO.1 GEN-Z INTERNSHIP IN INDIA • 100% PRACTICAL ✨</span>
+<h1>LEARN. BUILD.<br><span class="y">GET CERTIFIED.</span><br><span class="w">GET HIRED. 💅</span></h1>
+<p>No boring theory. Only <b>real projects, mentor on WhatsApp, certificate + LOR</b> that actually flexes in your resume & placements.</p>
+<button class="btn-w" onclick="document.getElementById('domains').scrollIntoView({behavior:'smooth'})">Explore Domains ✨</button>
+<button class="btn-b" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">Apply Free → It's FREE</button>
+<div class="stats"><div class="stat"><h2>10K+ 😍</h2><p>Happy Students</p></div><div class="stat"><h2>12+ 🔥</h2><p>Hot Domains</p></div><div class="stat"><h2>100% 💻</h2><p>Practical Only</p></div><div class="stat"><h2>✅🎓</h2><p>Verified Certificate</p></div></div>
+</div>
+<div class="marquee"><span>🔥 100% PRACTICAL • LIVE PROJECTS • MENTOR SUPPORT • VERIFIED CERTIFICATE • LOR • PLACEMENT READY • 🔥 100% PRACTICAL • LIVE PROJECTS • MENTOR SUPPORT • VERIFIED CERTIFICATE • LOR •</span></div>
+<div class="sec"><h2>Why Everyone Chooses <span class="sticker">ADHIXX?</span> 🤔💜</h2>
+<div class="bento"><div class="b1"><h3>💻 Real Projects, Not Theory</h3><p>Build portfolio projects that recruiters actually ask about.</p></div><div class="b2"><h3>🧑‍🏫 Mentor on WhatsApp</h3><p>Stuck? Just ping. Mentor replies fast, like a friend.</p></div><div class="b3"><h3>🎓 Certificate + LOR</h3><p>Verifiable certificate + Letter of Recommendation.</p></div><div class="b4"><h3>⏰ Flexible Timing</h3><p>College + Internship together. Learn at your pace.</p></div><div class="b5"><h3>🚀 From Zero to Placed ✨</h3><p>Thousands of students are building career with ADHIXX. Ab teri baari hai.</p></div></div></div>
+<div id="domains" class="sec"><h2>Pick Your Vibe 💜</h2><p class="sub">Tap any card — it will auto-select in form below 👇</p><div id="domainGrid" class="domains"></div></div>
+<div id="process" class="sec"><div class="process-wrap"><h2 style="color:white">Your Journey: Registration ➡️ Certificate 🎓</h2><div class="timeline"><div class="step"><div class="num">1️⃣</div><div><b>Fill Form (1 min)</b><p>Choose domain + duration, hit submit.</p></div></div><div class="step"><div class="num">2️⃣</div><div><b>Confirmation on WhatsApp</b><p>Our team texts you within 24 hours.</p></div></div><div class="step"><div class="num">3️⃣</div><div><b>Learn + Build Live Projects</b><p>Mentor, tasks, doubt support.</p></div></div><div class="step"><div class="num">4️⃣</div><div><b>Submit Final Project</b><p>Build one solid project for portfolio.</p></div></div><div class="step"><div class="num">5️⃣</div><div><b>Get Certificate + LOR 🎉</b><p>Verifiable certificate on email. Flex on LinkedIn.</p></div></div></div><div style="text-align:center"><button class="pill" style="padding:14px 32px;font-size:17px" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">Start My Journey →</button></div></div></div>
+<div id="apply" class="sec"><h2>APPLICATION FORM 📝 <span class="sticker">FREE</span></h2><p class="sub">Fill in 1 minute.</p><form id="applyForm" class="form-box"><input required name="name" placeholder="👤 Full Name *"><input required name="phone" placeholder="📞 Phone Number *"><input required name="whatsapp" placeholder="💬 WhatsApp Number *"><input required name="email" placeholder="📧 Email Address *" type="email"><input required name="college" placeholder="🏫 College Name *"><select required name="education"><option value="">🎓 Select Education *</option><option>B.Tech / BE</option><option>BCA / MCA</option><option>B.Sc / M.Sc</option><option>Diploma</option><option>Other</option></select><select required name="domain" id="domainSelect"><option value="">💜 Select Internship Domain *</option></select><select required name="duration"><option value="">⏰ Select Duration *</option><option>1 Month</option><option>2 Months</option><option>3 Months</option><option>6 Months</option></select><button>SUBMIT APPLICATION 🚀</button><p style="font-size:12px;text-align:center;color:#fff;margin-top:8px">Contact: adhixx.tech.01@gmail.com</p></form></div>
+<div id="terms" class="sec"><h2>TERMS & CONDITIONS 📜</h2><div class="terms"><p><b>1. Eligibility:</b> Any college student / fresher can apply.</p><p><b>2. Certificate:</b> Only after completing tasks & final project.</p><p><b>3. Conduct:</b> Plagiarism / fake submissions = cancellation.</p><p><b>4. Privacy:</b> Your data is used only for internship communication.</p><p><b>5. Contact:</b> <b>adhixx.tech.01@gmail.com</b></p><p><b>6. Support Numbers:</b> 9834780284, 8432660601</p><p style="font-size:13px;color:#888">© 2026 ADHIXX.TECH - All Rights Reserved.</p></div></div>
+<div class="footer">Made with 💜 by <b>ADHIXX.TECH</b> | 📧 <b>adhixx.tech.01@gmail.com</b> | 📞 9834780284, 8432660601</div>
+<div id="popup"><div class="popup-box"><div style="font-size:65px">🎉✅</div><h2 style="margin-top:8px">Application Successfully Submitted!</h2><p style="margin-top:10px;color:#333">Yayy! Our team will contact you soon on WhatsApp.</p><button onclick="closePopup()" style="margin-top:18px;background:#111;color:white;border:none;padding:12px 30px;border-radius:100px;font-weight:900;cursor:pointer">OK Done 💜</button></div></div>
+<script>
+const domains=["Java Developer","Python Developer","Cybersecurity","AI","ML","AIML","Full Stack","Data Science","Web Development","C++","UI/UX","Data Analytics"];
+const emojis=["☕","🐍","🛡️","🤖","🧠","✨","💻","📊","🌐","⚡","🎨","📈"];
+const colors=["c1","c2","c3","c4","c5","c6","c7","c8","c9","c10","c11","c12"];
+const grid=document.getElementById('domainGrid');const select=document.getElementById('domainSelect');
+domains.forEach((d,i)=>{grid.innerHTML+=`<div class="dcard ${colors[i]}" onclick="selectDomain('${d}')"><div class="e">${emojis[i]}</div><h3>${d}</h3><small>Apply →</small></div>`;select.innerHTML+=`<option>${d}</option>`;});
+function selectDomain(name){document.getElementById('domainSelect').value=name;document.getElementById('apply').scrollIntoView({behavior:'smooth'});}
+function closePopup(){document.getElementById('popup').style.display='none';}
+document.getElementById('applyForm').addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target).entries());const msg=`🔥 NEW APPLICATION - ADHIXX%0AName: ${d.name}%0APhone: ${d.phone}%0AWhatsApp: ${d.whatsapp}%0AEmail: ${d.email}%0ACollege: ${d.college}%0AEducation: ${d.education}%0ADomain: ${d.domain}%0ADuration: ${d.duration}`;document.getElementById('popup').style.display='flex';e.target.reset();setTimeout(()=>{window.open(`https://wa.me/919834780284?text=${msg}`,'_blank');},800);setTimeout(()=>{window.open(`https://wa.me/918432660601?text=${msg}`,'_blank');},1500);});
+</script>
+</body>
+</html>
